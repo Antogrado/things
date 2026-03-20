@@ -1,0 +1,42 @@
+.card{
+    background-color: rgb(245, 157, 98);
+    width: 500px;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px 5px rgba(189, 187, 187, 0.5); 
+}
+.card-ex-button button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background:none;
+    border:0px;
+    color:white
+} 
+.card-stars{
+    margin: 10px;
+    padding: 10px;
+    padding-top: 30px;
+    color:white
+    
+}
+.card-rm-button
+a{
+    color:white;
+    padding-bottom: 4px;
+    border-bottom: 2px solid white;
+    text-decoration: none;
+    
+}
+.card-rm-button
+{
+    padding: 10px;
+    margin: 10px;
+    padding-bottom: 30px;
+
+}
+.card-review{
+    margin-left:20px;
+    padding-right:50px;
+    color:rgb(105, 75, 56)
+}
